@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.env
+data/seed.txt
+student_private.pem
