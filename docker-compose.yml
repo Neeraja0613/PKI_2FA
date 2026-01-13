@@ -1,8 +1,15 @@
+version: "3.8"
+
 services:
   app:
     build: .
     ports:
       - "8080:8080"
     volumes:
-      - ./data:/data
-      - ./cron:/cron
+      - data_volume:/data
+      - cron_volume:/cron
+    restart: always
+
+volumes:
+  data_volume:
+  cron_volume:
